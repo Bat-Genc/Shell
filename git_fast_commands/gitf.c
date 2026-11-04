@@ -25,6 +25,9 @@
     ./gitf -c -b "some_branch"                                checks all remout diffs for the branch "some_branch"
     ./gitf -c -b "some_branch" -p                             checks all remout diffs for the branch "some_branch" and pulls them
     ./gitf -c -b "some_branch" -p -m "mesege_for_branch"      checks all remout diffs for the branch "some_branch" and pulls them and adds a messege for the commit "mesege_for_branch"
+    ./gitf -m "msg"                                           ensure with custom commit message
+    ./gitf -push ["msg"]                                      adds all diffs commits whit mesege ' ' (or msg) and pushes
+    ./gitf -push -m "msg"                                     same, flag form
     ./gitf -h | --help                                        shows help
 */
 /*
@@ -48,6 +51,8 @@
         v1 gitf -c -b "some_branch" checks all remout diffs for the branch "some_branch"
         v1 gitf -c -b "some_branch" -p checks all remout diffs for the branch "some_branch" and pulls them
         v1 gitf -c -b "some_branch" -p -m "mesege_for_branch" checks all remout diffs for the branch "some_branch" and pulls them and adds a messege for the commit "mesege_for_branch"
+        v1 gitf -m "msg" (ensure with custom commit message)
+        v1 gitf -push ["msg"] / -push -m "msg" (custom commit message for push)
         v1 gitf -h | --help shows help
     }
 */
